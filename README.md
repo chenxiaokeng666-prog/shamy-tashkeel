@@ -1,6 +1,13 @@
 # shamy-tashkeel
 
+[![PyPI version](https://img.shields.io/pypi/v/shamy-tashkeel.svg)](https://pypi.org/project/shamy-tashkeel/)
+[![Python versions](https://img.shields.io/pypi/pyversions/shamy-tashkeel.svg)](https://pypi.org/project/shamy-tashkeel/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![tests](https://github.com/omarelshamy25x/shamy-tashkeel/actions/workflows/tests.yml/badge.svg)](https://github.com/omarelshamy25x/shamy-tashkeel/actions/workflows/tests.yml)
+
 Name, count, order and remove the Arabic vowel marks.
+
+عدّ التشكيل وترتيبه وإزالته من النص العربي.
 
 Arabic is written either bare (`محمد`) or with the short vowels marked (`مُحَمَّد`). The marks
 carry information, and they also break exact matching, sorting and a naive diff, so most
