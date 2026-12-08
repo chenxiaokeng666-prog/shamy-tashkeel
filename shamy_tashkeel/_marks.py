@@ -94,6 +94,7 @@ def strip_marks(text: str, quranic: bool = True, tatweel: bool = True, dagger_al
         drop.add(TATWEEL)
     if dagger_alef:
         drop.add(DAGGER_ALEF)
+    text = unicodedata.normalize("NFC", text)
     return "".join(char for char in text if char not in drop)
 
 

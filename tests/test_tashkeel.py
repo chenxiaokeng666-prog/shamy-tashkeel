@@ -61,6 +61,15 @@ def test_stripping_leaves_the_letters():
     assert strip_marks(VOCALISED) == BARE
 
 
+def test_stripping_keeps_decomposed_alef_with_madda():
+    assert strip_marks("\u0627\u0653") == "\u0622"
+
+def test_stripping_keeps_decomposed_alef_with_hamza():
+    assert strip_marks("\u0627\u0654") == "\u0623"
+
+def test_stripping_still_removes_a_loose_mark():
+    assert strip_marks("\u0645\u064e") == "\u0645"
+
 def test_a_bare_word_is_unchanged():
     assert strip_marks(BARE) == BARE
 
