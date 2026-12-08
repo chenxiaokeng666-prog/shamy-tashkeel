@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- `strip_marks` normalises to NFC before it strips, so a decomposed alef with a madda above
+  (`U+0627 U+0653`) keeps its letter instead of collapsing to a bare alef.
+
 ## 0.1.0
 
 - `strip_marks` removes the vowels, the tanween, the sukun, the shadda, the Quranic annotation
