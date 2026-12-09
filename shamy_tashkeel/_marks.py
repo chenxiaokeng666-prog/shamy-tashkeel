@@ -130,6 +130,7 @@ def canonical(text: str) -> str:
     orders the marks by combining class, which makes the two spellings compare equal and hash
     the same, and that is what any comparison should run on first.
     """
+    _require_str(text, "canonical")
     return unicodedata.normalize("NFC", text)
 
 
@@ -140,6 +141,7 @@ def shadda_first(text: str) -> str:
     encoded order is the shadda first. This is a presentation choice, not a correctness one:
     :func:`canonical` is the order that matters for comparison.
     """
+    _require_str(text, "shadda_first")
     result = list(text)
     index = 0
     while index < len(result) - 1:

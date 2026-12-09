@@ -27,7 +27,7 @@ from shamy_tashkeel import (
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8")
 
 VOCALISED = "\u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f"  # مُحَمَّد
-BARE = "\u0645\u062d\u0645\u062f"  # محمد
+BARE = "\u0645حمد"  # محمد
 
 
 def _run(*args, **kwargs):
@@ -100,6 +100,18 @@ def test_latin_text_is_untouched():
 def test_stripping_rejects_a_non_string():
     with pytest.raises(TypeError):
         strip_marks(42)
+
+
+@pytest.mark.parametrize("bad", [None, 5, b"x"])
+def test_canonical_rejects_a_non_string(bad):
+    with pytest.raises(TypeError, match="canonical"):
+        canonical(bad)
+
+
+@pytest.mark.parametrize("bad", [None, 5, b"x"])
+def test_shadda_first_rejects_a_non_string(bad):
+    with pytest.raises(TypeError, match="shadda_first"):
+        shadda_first(bad)
 
 
 def test_the_dagger_alef_can_be_written_out():
