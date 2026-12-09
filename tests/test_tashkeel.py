@@ -27,7 +27,7 @@ from shamy_tashkeel import (
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8")
 
 VOCALISED = "\u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f"  # مُحَمَّد
-BARE = "\u0645حمد"  # محمد
+BARE = "\u0645\u062d\u0645\u062f"  # محمد
 
 
 def _run(*args, **kwargs):
